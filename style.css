@@ -814,3 +814,30 @@ body.pl .lang-en {
     font-size: 22px;
     color: var(--accent, #ff7a1a);
 }
+
+/* --- Kafelek "Więcej za darmo" (strona główna) --- */
+.freebies-cover {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 84px;
+    line-height: 1;
+    background: linear-gradient(160deg, rgba(57, 217, 138, .22), rgba(154, 66, 255, .12)), var(--panel2);
+    border: 1px solid rgba(255, 255, 255, .12);
+}
+
+/* --- Pojedyncze zdjęcie pozycji na stronie "Więcej za darmo" --- */
+.freebie-photo {
+    max-width: 560px;
+    margin: 0 0 18px;
+}
+
+.freebie-desc {
+    color: var(--muted);
+    line-height: 1.6;
+    margin: 0 0 18px;
+    max-width: 760px;
+}
